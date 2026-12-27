@@ -1,2 +1,2 @@
-Relatório desenvolvido para controle da quantidade de funcionários e os gastos com ele por setor,  qual maior salário e o melhor funcionário.
+Relatório desenvolvido para controle da quantidade de funcionários e os gastos com ele por setor,  qual maior salário e o melhor funcionário. A base de dados foi tratada no power bi e feita manipulação com gráfico e dax no power bi.
 link do relatório: https://app.powerbi.com/Redirect?action=OpenReport&appId=a42d134c-7eb7-47b4-9e84-abf123100bca&reportObjectId=821046ff-9d67-458b-aa62-5594098d1c2a&ctid=b7b34f27-18ed-4584-9bf1-d1e70e551ab9&reportPage=3bf1214bc95121b96758&pbi_source=appShareLink&portalSessionId=e7ac7069-a678-45c2-a654-cb78a93d7ecc
